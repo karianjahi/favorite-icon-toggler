@@ -1,0 +1,18 @@
+#main-body {
+    font-family: arial;
+    text-align: center;
+    margin: 40%;   
+}
+
+.btn {
+    border: 0px;
+    background-color: white;
+    font-size: 20px;
+}
+
+.line {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 50px;
+}
