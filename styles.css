@@ -16,3 +16,28 @@
     flex-wrap: nowrap;
     gap: 50px;
 }
+
+.item-list {
+    list-style: none;
+}
+
+.favorite-icon {
+    border: none;
+    background: none;
+    padding: 20px;
+    font-size: 1.3em;
+}
+
+.item-list li {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.filled {
+    color: red;
+   
+}
