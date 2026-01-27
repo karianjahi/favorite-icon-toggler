@@ -1,3 +1,4 @@
+🔗 **Live Demo:** [Favorite Icon Toggler](https://karianjahi.github.io/favorite-icon-toggler/)
 # Favorite Icon Toggler ❤️🤍
 
 A tiny vanilla **HTML/CSS/JS** mini-project that lets users mark list items as “favorite” by clicking a heart icon. Each click **toggles** between an outlined heart (not favorited) and a filled heart (favorited).
